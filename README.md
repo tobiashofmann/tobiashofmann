@@ -52,9 +52,9 @@ Bridging enterprise architecture with hands-on SAP development — making sure t
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [On UI5](https://www.itsfullofstars.de/2026/12/on-ui5/)
 - [On IDEs](https://www.itsfullofstars.de/2026/12/on-ides/)
-- [SAP partner in the age of AI](https://www.itsfullofstars.de/2026/12/sap-partner-in-the-age-of-ai/)
+- [SAP partners in the age of AI](https://www.itsfullofstars.de/2026/12/sap-partner-in-the-age-of-ai/)
 - [UI5 Blueprint Audit](https://www.itsfullofstars.de/2026/11/ui5-blueprint-audit/)
 - [More personal data delivered by SAP](https://www.itsfullofstars.de/2026/11/more-personal-data-delivered-by-sap/)
-- [Update Astro with the help of AI](https://www.itsfullofstars.de/2026/11/update-astro-with-the-help-of-ai/)
 <!-- BLOG-POST-LIST:END -->
