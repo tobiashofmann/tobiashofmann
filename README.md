@@ -52,9 +52,9 @@ Bridging enterprise architecture with hands-on SAP development — making sure t
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [SAP ABAP code quality](https://www.itsfullofstars.de/2026/12/sap-abap-code-quality/)
 - [Shift Left - SBOM](https://www.itsfullofstars.de/2026/12/shift-left-sbom/)
 - [On UI5](https://www.itsfullofstars.de/2026/12/on-ui5/)
 - [On IDEs](https://www.itsfullofstars.de/2026/12/on-ides/)
 - [SAP partners in the age of AI](https://www.itsfullofstars.de/2026/12/sap-partner-in-the-age-of-ai/)
-- [UI5 Blueprint Audit](https://www.itsfullofstars.de/2026/11/ui5-blueprint-audit/)
 <!-- BLOG-POST-LIST:END -->
