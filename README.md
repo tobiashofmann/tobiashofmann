@@ -30,15 +30,26 @@ Over the years I've spoken at and participated in events across the global SAP c
 ![SAPPHIRE NOW](https://img.shields.io/badge/SAP-SAPPHIRE%20NOW-0FAAFF?style=flat-square)
 ![SAP TechEd](https://img.shields.io/badge/SAP-TechEd-0FAAFF?style=flat-square)
 ![SAP NOW](https://img.shields.io/badge/SAP-NOW-0FAAFF?style=flat-square)
-![SAP Inside Track](https://img.shields.io/badge/SAP-Inside%20Track-0FAAFF?style=flat-square)
+![SAP Inside Tracks](https://img.shields.io/badge/SAP-Inside%20Tracks-0FAAFF?style=flat-square)
 ![SAP Meetups](https://img.shields.io/badge/SAP-Meetups-0FAAFF?style=flat-square)
+![Meetup Rio de Janeiro](https://img.shields.io/badge/Meetup-Rio%20de%20Janeiro-0FAAFF?style=flat-square)
 
-- 🌱 Co-founder of **[ABAPConf](https://abapconf.net)**
+- 🌱 Co-founder of **[ABAPConf](https://www.abapconf.org)**
 - 🇧🇷 Drove the growth of **SAP Inside Track Brazil** from a single event of under 20 attendees into a multi-city series — over 300 people at a single event, and thousands over the years
 
 ## 💡 What I care about
 
 Bridging enterprise architecture with hands-on SAP development — making sure technical decisions actually serve the business, not just the roadmap.
+
+## 🔒 Security
+
+I care about security: making the internet more secure, one clicked link at a time. No hacking needed, usually a browser and some curiosity are enough. What I find, I report. So far, that includes:
+
+- 👥 **Customer data:** names, addresses and contact details accessible to anyone through public OData services [[1]](https://www.itsfullofstars.de/2022/08/data-leakage-exposed-millions-of-customer-records/) [[2]](https://www.itsfullofstars.de/2024/05/another-data-leakage-this-time-in-a-web-shop-app/) [[3]](https://www.itsfullofstars.de/2022/03/data-leakage-gives-access-to-private-data-of-sap-customers/)
+- 🪪 **Personal data:** names, e-mail addresses and profile pictures of employees, event participants and community members [[4]](https://www.itsfullofstars.de/2023/10/data-leakage-at-sap-exposed-user-data/) [[5]](https://www.itsfullofstars.de/2025/02/marketing-first-data-privacy-last/) [[6]](https://www.itsfullofstars.de/2022/05/wie-man-mit-einer-meldung-zu-einem-dsgvo-verstos-richtig-umgeht/)
+- 🔑 **Account enumeration:** checking whether a user ID exists, without logging in [[7]](https://www.itsfullofstars.de/2024/01/enabling-a-discrepancy-factor-by-enabling-user-enumeration/) [[8]](https://www.itsfullofstars.de/2024/01/api-first-account-enumeration-as-a-service/)
+- 📂 **Documents and internal content:** open file repositories, internal pages and training material beyond the booked subscription [[9]](https://www.itsfullofstars.de/2022/05/mind-the-protocol/) [[10]](https://www.itsfullofstars.de/2023/09/access-to-internal-sap-help-site/) [[11]](https://www.itsfullofstars.de/2023/02/stretching-access-to-training-material-in-sap-learning-hub/)
+- 🍪 **Privacy and GDPR:** tracking without consent and cookie settings that don't work [[12]](https://www.itsfullofstars.de/2026/11/rothaus-shop-und-dsgvo/) [[13]](https://www.itsfullofstars.de/2023/03/take-care-of-your-templates/)
 
 ## 📊 GitHub Stats
 
