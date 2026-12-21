@@ -63,9 +63,9 @@ I care about security: making the internet more secure, one clicked link at a ti
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Official ABAP release mapping table from SAP](https://www.itsfullofstars.de/2026/12/official-abap-release-mapping/)
 - [ADT Bundle Builder 2026-12](https://www.itsfullofstars.de/2026/12/adt-bundle-builder-2026-12/)
 - [SAP ABAP code quality](https://www.itsfullofstars.de/2026/12/sap-abap-code-quality/)
 - [Shift Left - SBOM](https://www.itsfullofstars.de/2026/12/shift-left-sbom/)
 - [On UI5](https://www.itsfullofstars.de/2026/12/on-ui5/)
-- [On IDEs](https://www.itsfullofstars.de/2026/12/on-ides/)
 <!-- BLOG-POST-LIST:END -->
