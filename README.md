@@ -44,11 +44,11 @@ Over the years I've spoken at and participated in events across the global SAP c
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [ABAP mutation testing flow](https://www.itsfullofstars.de/2026/12/abap-mutation-testing-flow/)
+- [ABAP mutation testing rules](https://www.itsfullofstars.de/2026/12/abap-mutation-testing-rules/)
 - [Mutation testing for ABAP unit tests](https://www.itsfullofstars.de/2026/12/mutation-testing-for-abap-unit-tests/)
 - [Official ABAP release mapping table from SAP](https://www.itsfullofstars.de/2026/12/official-abap-release-mapping/)
 - [ADT Bundle Builder 2026-12](https://www.itsfullofstars.de/2026/12/adt-bundle-builder-2026-12/)
-- [SAP ABAP code quality](https://www.itsfullofstars.de/2026/12/sap-abap-code-quality/)
-- [Shift Left - SBOM](https://www.itsfullofstars.de/2026/12/shift-left-sbom/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🛠️ Tech Stack
